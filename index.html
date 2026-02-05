@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación XV Años</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Hero Principal -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <p class="invitation-text">Estás invitado a celebrar</p>
+            <p class="invitation-text-sub">los XV años de</p>
+            <h1 class="quinceanera-name">Marceline</h1>
+            <div class="decorative-line"></div>
+            <button class="scroll-button" id="scrollButton">
+                <span class="scroll-text">Ver detalles</span>
+                <svg class="scroll-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 5V19M12 19L19 12M12 19L5 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </section>
+    
+    <!-- Sección de Detalles -->
+    <section class="details-section" id="details">
+        <div class="details-container">
+            <h2 class="section-title">Detalles del Evento</h2>
+            <div class="decorative-divider"></div>
+            
+            <div class="details-grid">
+                <!-- Fecha -->
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="6" width="18" height="15" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M3 10H21" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M7 3V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M17 3V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="detail-label">Fecha</h3>
+                    <p class="detail-info">Martes, 21 de Marzo</p>
+                    <p class="detail-year">2026</p>
+                </div>
+                
+                <!-- Hora -->
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M12 7V12L15 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="detail-label">Hora</h3>
+                    <p class="detail-info">7:00 PM</p>
+                    <p class="detail-sub">Puntualidad apreciada</p>
+                </div>
+                
+                <!-- Recepción -->
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M9 22V12H15V22" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="detail-label">Recepción</h3>
+                    <p class="detail-info">Salón Jardín Real</p>
+                    <p class="detail-sub">Avenida de las Flores #456</p>
+                </div>
+            </div>
+            
+            <!-- Botones de ubicación -->
+            <div class="location-buttons">
+                <a href="#" class="location-btn" id="recepcionBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    Ver ubicación recepción
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Cuenta Regresiva -->
+<section class="countdown-section" id="countdown">
+    <div class="countdown-container">
+        <h2 class="section-title">Faltan</h2>
+        <div class="decorative-divider"></div>
+        
+        <div class="countdown-grid" id="countdownGrid">
+            <div class="countdown-card">
+                <div class="countdown-number" id="days">00</div>
+                <div class="countdown-label">Días</div>
+            </div>
+            <div class="countdown-card">
+                <div class="countdown-number" id="hours">00</div>
+                <div class="countdown-label">Horas</div>
+            </div>
+            <div class="countdown-card">
+                <div class="countdown-number" id="minutes">00</div>
+                <div class="countdown-label">Minutos</div>
+            </div>
+            <div class="countdown-card">
+                <div class="countdown-number" id="seconds">00</div>
+                <div class="countdown-label">Segundos</div>
+            </div>
+        </div>
+        
+        <p class="countdown-message" id="countdownMessage">
+            Para celebrar este momento especial
+        </p>
+    </div>
+</section>
+
+<!-- Sección de Código de Vestimenta -->
+<section class="dresscode-section" id="dresscode">
+    <div class="dresscode-container">
+        <h2 class="section-title">Código de Vestimenta</h2>
+        <div class="decorative-divider"></div>
+        
+        <p class="dresscode-subtitle">Formal - Elegancia en tonos suaves</p>
+        
+        <!-- Selector de género -->
+        <div class="gender-selector">
+            <button class="gender-btn active" data-gender="women" id="womenBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="6" r="4" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M12 10V22M12 22L8 18M12 22L16 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Mujeres</span>
+            </button>
+            <button class="gender-btn" data-gender="men" id="menBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="10" cy="14" r="4" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M14 4L20 4M20 4L20 10M20 4L14 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Hombres</span>
+            </button>
+        </div>
+        
+        <!-- Contenido para mujeres -->
+        <div class="dresscode-content active" id="womenContent">
+            <!-- Paleta de colores interactiva -->
+            <div class="color-palette-section">
+                <h3 class="palette-title">Paleta de Colores Sugerida</h3>
+                <div class="color-swatches">
+                    <div class="color-swatch" data-color="sage" style="background: linear-gradient(135deg, #A5B09B, #8A9681);">
+                        <div class="swatch-overlay">
+                            <span class="swatch-name">Sage</span>
+                        </div>
+                    </div>
+                    <div class="color-swatch" data-color="cream" style="background: linear-gradient(135deg, #F5F3EE, #E8E3D8);">
+                        <div class="swatch-overlay">
+                            <span class="swatch-name">Cream</span>
+                        </div>
+                    </div>
+                    <div class="color-swatch" data-color="blush" style="background: linear-gradient(135deg, #E8C4B8, #D4A5A5);">
+                        <div class="swatch-overlay">
+                            <span class="swatch-name">Blush</span>
+                        </div>
+                    </div>
+                    <div class="color-swatch" data-color="champagne" style="background: linear-gradient(135deg, #F7E7CE, #E8D4B8);">
+                        <div class="swatch-overlay">
+                            <span class="swatch-name">Champagne</span>
+                        </div>
+                    </div>
+                    <div class="color-swatch" data-color="lavender" style="background: linear-gradient(135deg, #C8B8D0, #B8A8C8);">
+                        <div class="swatch-overlay">
+                            <span class="swatch-name">Lavanda</span>
+                        </div>
+                    </div>
+                    <div class="color-swatch" data-color="dusty" style="background: linear-gradient(135deg, #C4B5A0, #B0A090);">
+                        <div class="swatch-overlay">
+                            <span class="swatch-name">Dusty Rose</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sugerencias de vestimenta -->
+            <div class="outfit-suggestions">
+                <div class="suggestion-card">
+                    <div class="suggestion-icon">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h4 class="suggestion-title">Vestidos Largos</h4>
+                    <p class="suggestion-text">Preferiblemente hasta el tobillo, en tonos pastel y suaves</p>
+                </div>
+                
+                <div class="suggestion-card">
+                    <div class="suggestion-icon">
+                        <i class="fa-solid fa-shoe-prints"></i> 
+                    </div>
+                    <h4 class="suggestion-title">Tacones Elegantes</h4>
+                    <p class="suggestion-text">Tonos nude, dorado o plateado complementan perfectamente</p>
+                </div>
+            </div>
+            
+            <!-- Nota importante -->
+            <div class="dresscode-note">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 9V13M12 17H12.01M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <p>Por favor evita el color blanco, está reservado para la quinceañera</p>
+            </div>
+        </div>
+        
+        <!-- Contenido para hombres -->
+        <div class="dresscode-content" id="menContent">
+            <!-- Sugerencias de vestimenta para hombres -->
+            <div class="outfit-suggestions">
+                <div class="suggestion-card">
+                    <div class="suggestion-icon">
+                        <i class="fa-solid fa-user-tie"></i> 
+                    </div>
+                    <h4 class="suggestion-title">Traje Formal</h4>
+                    <p class="suggestion-text">Traje oscuro (negro, azul marino o gris) con corbata o moño</p>
+                </div>
+                
+                <div class="suggestion-card">
+                    <div class="suggestion-icon">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <h4 class="suggestion-title">Camisa y Pantalón</h4>
+                    <p class="suggestion-text">Camisa clara con pantalón de vestir y zapatos formales</p>
+                </div>
+            </div>
+            
+            <!-- Paleta de colores para hombres -->
+            <div class="color-palette-section">
+                <h3 class="palette-title">Colores Sugeridos</h3>
+                <div class="color-swatches men-colors">
+                    <div class="color-swatch" data-color="navy" style="background: linear-gradient(135deg, #1B2845, #0F1B2E);">
+                        <div class="swatch-overlay">
+                            <span class="swatch-name">Azul Marino</span>
+                        </div>
+                    </div>
+                    <div class="color-swatch" data-color="charcoal" style="background: linear-gradient(135deg, #36454F, #2C3539);">
+                        <div class="swatch-overlay">
+                            <span class="swatch-name">Gris Oscuro</span>
+                        </div>
+                    </div>
+                    <div class="color-swatch" data-color="black" style="background: linear-gradient(135deg, #2C2C2C, #1A1A1A);">
+                        <div class="swatch-overlay">
+                            <span class="swatch-name">Negro</span>
+                        </div>
+                    </div>
+                    <div class="color-swatch light" data-color="white" style="background: linear-gradient(135deg, #FFFFFF, #F5F5F5);">
+                        <div class="swatch-overlay">
+                            <span class="swatch-name">Camisa Blanca</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Nota importante -->
+            <div class="dresscode-note">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 9V13M12 17H12.01M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <p>Evita ropa demasiado casual</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Galería -->
+<section class="gallery-section" id="gallery">
+    <div class="gallery-container">
+        <h2 class="section-title">Momentos Especiales</h2>
+        <div class="decorative-divider"></div>
+        <p class="gallery-subtitle">Algunos recuerdos de Marceline</p>
+        
+        <!-- Grid de fotos -->
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Las fotos se cargarán dinámicamente desde JavaScript -->
+        </div>
+        
+        <!-- Paginación -->
+        <div class="gallery-pagination" id="galleryPagination">
+            <button class="pagination-btn prev-btn" id="prevBtn" aria-label="Página anterior">
+                <i data-lucide="chevron-left" width="20" height="20"></i>
+            </button>
+            <div class="pagination-dots" id="paginationDots"></div>
+            <button class="pagination-btn next-btn" id="nextBtn" aria-label="Página siguiente">
+                <i data-lucide="chevron-right" width="20" height="20"></i>
+            </button>
+        </div>
+        
+        <!-- Contador de páginas -->
+        <p class="page-counter" id="pageCounter">
+            <span id="currentPage">1</span> de <span id="totalPages">1</span>
+        </p>
+    </div>
+    
+    <!-- Modal de foto ampliada -->
+    <div class="photo-modal" id="photoModal">
+        <button class="modal-close" id="modalClose" aria-label="Cerrar">
+            <i data-lucide="x" width="28" height="28"></i>
+        </button>
+        <button class="modal-nav modal-prev" id="modalPrev" aria-label="Anterior">
+            <i data-lucide="chevron-left" width="32" height="32"></i>
+        </button>
+        <button class="modal-nav modal-next" id="modalNext" aria-label="Siguiente">
+            <i data-lucide="chevron-right" width="32" height="32"></i>
+        </button>
+        <div class="modal-content">
+            <img src="" alt="Foto ampliada" id="modalImage" class="modal-image">
+            <div class="modal-counter" id="modalCounter"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Confirmación de Asistencia -->
+<section class="rsvp-section" id="rsvp">
+    <div class="rsvp-container">
+        <div class="rsvp-content">
+            <div class="rsvp-icon-wrapper">
+                <div class="rsvp-icon-circle"></div>
+                <i data-lucide="heart" class="rsvp-heart-icon"></i>
+            </div>
+            
+            <h2 class="section-title rsvp-title">Confirma tu Asistencia</h2>
+            <div class="decorative-divider"></div>
+            
+            <p class="rsvp-message">
+                Tu presencia es el mejor regalo. Por favor confirma tu asistencia 
+                antes del <strong>5 de Marzo</strong> para que podamos preparar 
+                todo con cariño.
+            </p>
+            
+            <!-- Formulario de confirmación -->
+            <div class="rsvp-form">
+                <div class="form-group">
+                    <label for="guestName" class="form-label">
+                        <i data-lucide="user" width="18" height="18"></i>
+                        Tu nombre completo
+                    </label>
+                    <input 
+                        type="text" 
+                        id="guestName" 
+                        class="form-input" 
+                        placeholder="Ej: María González"
+                        required
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="guestCount" class="form-label">
+                        <i data-lucide="users" width="18" height="18"></i>
+                        Número de acompañantes
+                    </label>
+                    <div class="guest-counter">
+                        <button type="button" class="counter-btn" id="decreaseBtn" aria-label="Disminuir">
+                            <i data-lucide="minus" width="18" height="18"></i>
+                        </button>
+                        <input 
+                            type="number" 
+                            id="guestCount" 
+                            class="counter-input" 
+                            value="0" 
+                            min="0" 
+                            max="5"
+                            readonly
+                        >
+                        <button type="button" class="counter-btn" id="increaseBtn" aria-label="Aumentar">
+                            <i data-lucide="plus" width="18" height="18"></i>
+                        </button>
+                    </div>
+                    <p class="counter-note">Incluye solo acompañantes (tú ya estás contado)</p>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">
+                        <i data-lucide="check-circle" width="18" height="18"></i>
+                        ¿Confirmas tu asistencia?
+                    </label>
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input type="radio" name="attendance" value="si" id="attendYes" checked>
+                            <span class="radio-custom"></span>
+                            <span class="radio-label">
+                                <i data-lucide="smile" width="20" height="20"></i>
+                                ¡Sí, ahí estaré!
+                            </span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="attendance" value="no" id="attendNo">
+                            <span class="radio-custom"></span>
+                            <span class="radio-label">
+                                <i data-lucide="frown" width="20" height="20"></i>
+                                No podré asistir
+                            </span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Botón de WhatsApp -->
+            <button class="whatsapp-btn" id="whatsappBtn">
+                <span class="whatsapp-icon-wrapper">
+                    <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="currentColor"/>
+                    </svg>
+                </span>
+                <span class="whatsapp-text">
+                    <span class="whatsapp-text-main">Confirmar por WhatsApp</span>
+                    <span class="whatsapp-text-sub">Respuesta inmediata</span>
+                </span>
+                <i data-lucide="send" class="whatsapp-arrow" width="20" height="20"></i>
+            </button>
+            
+            <p class="rsvp-note">
+                <i data-lucide="info" width="16" height="16"></i>
+                Al confirmar, te contactaremos para confirmar los detalles
+            </p>
+        </div>
+        
+        <!-- Decoración de fondo -->
+        <div class="rsvp-decoration rsvp-decoration-1"></div>
+        <div class="rsvp-decoration rsvp-decoration-2"></div>
+        <div class="rsvp-decoration rsvp-decoration-3"></div>
+    </div>
+</section>
+
+<!-- Reproductor de Música Flotante -->
+<div class="music-player" id="musicPlayer">
+    <button class="music-toggle" id="musicToggle" aria-label="Reproducir música">
+        <div class="music-icon-wrapper">
+            <i data-lucide="music" class="music-icon music-icon-default" width="24" height="24"></i>
+            <i data-lucide="pause" class="music-icon music-icon-pause" width="24" height="24"></i>
+        </div>
+        <div class="music-waves">
+            <span class="wave"></span>
+            <span class="wave"></span>
+            <span class="wave"></span>
+            <span class="wave"></span>
+        </div>
+    </button>
+    
+    <!-- Panel expandido (opcional) -->
+    <div class="music-info" id="musicInfo">
+        <div class="music-info-content">
+            <p class="music-song-title" id="songTitle">Canción Especial</p>
+            <p class="music-artist" id="artistName">Marceline</p>
+        </div>
+        <button class="music-close" id="musicInfoClose" aria-label="Cerrar info">
+            <i data-lucide="x" width="18" height="18"></i>
+        </button>
+    </div>
+</div>
+
+<!-- Audio element (oculto) -->
+<audio id="backgroundMusic" loop>
+    <source src="assets/audio/song.mp3" type="audio/mpeg">
+    <source src="assets/audio/song.ogg" type="audio/ogg">
+    Tu navegador no soporta el elemento de audio.
+</audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
